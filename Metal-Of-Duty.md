@@ -1,4 +1,4 @@
 
 First Person Shooter
 
-In this game you take control of a Soldier in the future who is sent to hunt down alien forces in a moon base that is hanging around Earth. The Soldier is programmed to hunt these alien forces and make sure that they do not cause harm to Earth and must eliminate every single Ailen soldier that is in the Moon Base.
+In this game you take control of a Soldier in the future for is on combat training and he is tasked in shooting targets to gain points and earn a rank. He is in a VR setting of a Moonbase and he has to take out as many targets as he can to complete the task and become member of elitie squad of soldiers.
