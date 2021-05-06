@@ -1,0 +1,2 @@
+
+The vison of this game is about imagine of a environment you are in, in order to complete a task. The game is of the Soldier of a VR imagining what his skill and what he has to do in order to take out all the targets he can. Its like imagining what its like to be in a combat scene and being able to fight off enemies and destroying any one that gets in your way.
